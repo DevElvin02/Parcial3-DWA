@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Cuestionario interactivo para estudiar JavaScript, TypeScript y React." />
+  <title>Repaso para el parcial | JavaScript y React</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand-mark">JS<span>+</span>React</div>
+      <div class="top-meta">REPASO PARA EL PARCIAL · CLASES 26–36</div>
+    </header>
+
+    <section class="intro" id="intro">
+      <p class="eyebrow">MODO DE ESTUDIO</p>
+      <h1>Demuestra lo que<br /><span>realmente sabes.</span></h1>
+      <p class="intro-copy">44 preguntas basadas en tus diapositivas. Lee con atención: las opciones incorrectas son parecidas a la respuesta correcta.</p>
+      <div class="stats-row">
+        <div><strong>44</strong><small>preguntas</small></div>
+        <div><strong>4</strong><small>opciones</small></div>
+        <div><strong>11</strong><small>clases</small></div>
+      </div>
+      <button class="primary-btn" id="start-btn">Comenzar cuestionario <span>→</span></button>
+      <p class="small-note">No verás la respuesta correcta hasta responder.</p>
+    </section>
+
+    <section class="quiz hidden" id="quiz" aria-live="polite">
+      <div class="quiz-heading">
+        <div><p class="eyebrow" id="class-label">CLASE 26</p><h2 id="topic-label">Objetos en JS</h2></div>
+        <div class="counter"><span id="current-number">1</span><span class="counter-slash">/</span><span id="total-number">44</span></div>
+      </div>
+      <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+      <div class="question-card">
+        <p class="question-kicker">PREGUNTA</p>
+        <h3 id="question-text"></h3>
+        <div class="options" id="options"></div>
+        <div class="feedback hidden" id="feedback" role="status"></div>
+        <div class="actions">
+          <button class="text-btn" id="quit-btn">Salir</button>
+          <button class="primary-btn" id="next-btn" disabled>Siguiente <span>→</span></button>
+        </div>
+      </div>
+      <p class="quiz-footnote">Selecciona la opción que consideres correcta.</p>
+    </section>
+
+    <section class="results hidden" id="results">
+      <p class="eyebrow">RESULTADO FINAL</p>
+      <h2 id="result-title">¡Cuestionario terminado!</h2>
+      <div class="score-circle"><strong id="score">0%</strong><span>aciertos</span></div>
+      <p class="result-summary" id="result-summary"></p>
+      <div class="result-stats">
+        <div><strong id="correct-count">0</strong><span>Correctas</span></div>
+        <div><strong id="wrong-count">0</strong><span>Incorrectas</span></div>
+        <div><strong id="answered-count">44</strong><span>Respondidas</span></div>
+      </div>
+      <div class="result-actions">
+        <button class="primary-btn" id="retry-btn">Volver a intentar <span>↻</span></button>
+        <button class="secondary-btn" id="review-btn">Revisar respuestas</button>
+      </div>
+      <div class="review-list hidden" id="review-list"></div>
+    </section>
+
+    <footer><span>Material de estudio · JavaScript, TypeScript y React</span><span>Hecho para practicar</span></footer>
+  </main>
+</body>
+</html>
